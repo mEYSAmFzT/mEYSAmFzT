@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 265" width="100%" role="img" aria-label="root@mEYSAmFzT:~/dev — mEYSAm Fazel | Web, Network &amp; Infra Engineer">
+  <defs>
+    <linearGradient id="crtBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020402"/>
+      <stop offset="55%" stop-color="#050805"/>
+      <stop offset="100%" stop-color="#070d07"/>
+    </linearGradient>
+    <linearGradient id="phosphorLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#39ff7a"/>
+      <stop offset="60%" stop-color="#2bbf5c"/>
+      <stop offset="100%" stop-color="#5cf6ff"/>
+    </linearGradient>
+    <radialGradient id="phosphorGlow" cx="16%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#39ff7a" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#39ff7a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="88%" cy="72%" r="48%">
+      <stop offset="0%" stop-color="#5cf6ff" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#5cf6ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0"/>
+      <rect y="2" width="4" height="1" fill="#000000" fill-opacity="0.28"/>
+    </pattern>
+  </defs>
+
+  <!-- Terminal Window Frame -->
+  <rect x="2" y="2" width="896" height="261" rx="10" fill="url(#crtBg)" stroke="#143614" stroke-width="1.5"/>
+  <rect x="2" y="2" width="896" height="261" rx="10" fill="url(#phosphorGlow)"/>
+  <rect x="2" y="2" width="896" height="261" rx="10" fill="url(#cyanGlow)"/>
+  <rect x="2" y="2" width="896" height="261" rx="10" fill="url(#scanlines)"/>
+
+  <!-- Titlebar -->
+  <rect x="2" y="2" width="896" height="42" rx="10" fill="#070b07"/>
+  <rect x="2" y="34" width="896" height="10" fill="#070b07"/>
+  <line x1="2" y1="44" x2="898" y2="44" stroke="#143614" stroke-width="1"/>
+
+  <!-- Traffic Lights -->
+  <circle cx="28" cy="23" r="5.5" fill="#ff5f56"/>
+  <circle cx="46" cy="23" r="5.5" fill="#ffbd2e"/>
+  <circle cx="64" cy="23" r="5.5" fill="#27c93f"/>
+
+  <!-- Shell Path -->
+  <text x="86" y="27" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="12.5">
+    <tspan fill="#eafff1" font-weight="700">root</tspan><tspan fill="#5f8d68">@mEYSAmFzT: </tspan><tspan fill="#5cf6ff" font-weight="600">~/dev</tspan>
+  </text>
+
+  <!-- Status & GitHub Pro Pills (Top Right) -->
+  <g transform="translate(592, 11)">
+    <rect x="0" y="0" width="188" height="24" rx="3" fill="#0d1208" stroke="#ffd24a" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="14" cy="12" r="3.8" fill="#ffd24a">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="26" y="16" fill="#ffd24a" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600">available for work</text>
+  </g>
+  <g transform="translate(790, 11)">
+    <rect x="0" y="0" width="88" height="24" rx="3" fill="#07180d" stroke="#39ff7a" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="44" y="16" text-anchor="middle" fill="#39ff7a" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700">PRO ★</text>
+  </g>
+
+  <!-- Command Prompt -->
+  <text x="36" y="76" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13">
+    <tspan fill="#39ff7a" font-weight="700">root</tspan><tspan fill="#5f8d68">@mEYSAmFzT:</tspan><tspan fill="#5cf6ff">~/dev</tspan><tspan fill="#39ff7a" font-weight="700">$ </tspan><tspan fill="#eafff1" font-weight="600">whoami --full</tspan>
+  </text>
+
+  <!-- Main Heading -->
+  <text x="36" y="128" fill="#eafff1" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="42" font-weight="800" letter-spacing="-0.8">
+    mEYSAm Fazel<tspan fill="#39ff7a">_<animate attributeName="opacity" values="1;1;0.18;0.18;1" keyTimes="0;0.54;0.55;0.99;1" dur="1.1s" repeatCount="indefinite"/></tspan>
+  </text>
+
+  <!-- Role Line -->
+  <text x="36" y="162" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="15.5" font-weight="600">
+    <tspan fill="#5f8d68">&gt; </tspan><tspan fill="#39ff7a">Web Development, Network &amp; Infrastructure Specialist</tspan>
+  </text>
+
+  <!-- Summary Line -->
+  <text x="36" y="191" fill="#5f8d68" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5">
+    Bridging <tspan fill="#39ff7a">pixel-level UI craft</tspan> with hardened <tspan fill="#39ff7a">Linux &amp; XHTTP tunneling</tspan> architecture.
+  </text>
+
+  <!-- Bottom Terminal Check Pills -->
+  <text x="36" y="232" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12">
+    <tspan fill="#39ff7a" font-weight="700">[x]</tspan><tspan fill="#eafff1"> Tehran, IR (UTC+3:30)   </tspan>
+    <tspan fill="#39ff7a" font-weight="700">[x]</tspan><tspan fill="#eafff1"> 6+ yrs shipping · 15m reply   </tspan>
+    <tspan fill="#39ff7a" font-weight="700">[x]</tspan><tspan fill="#eafff1"> 100% project success</tspan>
+  </text>
+
+  <!-- Right Terminal ASCII / Relay Node Graphic -->
+  <g transform="translate(690, 68)">
+    <rect x="0" y="0" width="186" height="134" rx="4" fill="#030503" stroke="#143614" stroke-width="1"/>
+    <text x="12" y="20" fill="#1c7a3c" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5">// edge-relay.status</text>
+
+    <line x1="36" y1="50" x2="96" y2="40" stroke="#1f4d1f" stroke-width="1.3"/>
+    <line x1="96" y1="40" x2="152" y2="72" stroke="#1f4d1f" stroke-width="1.3"/>
+    <line x1="36" y1="50" x2="74" y2="104" stroke="#1f4d1f" stroke-width="1.3"/>
+    <line x1="74" y1="104" x2="152" y2="72" stroke="#1f4d1f" stroke-width="1.3"/>
+
+    <circle cx="36" cy="50" r="4.5" fill="#030503" stroke="#39ff7a" stroke-width="1.8"/>
+    <circle cx="96" cy="40" r="4" fill="#030503" stroke="#5cf6ff" stroke-width="1.8"/>
+    <circle cx="152" cy="72" r="5" fill="#030503" stroke="#39ff7a" stroke-width="1.8"/>
+    <circle cx="74" cy="104" r="4" fill="#030503" stroke="#ffd24a" stroke-width="1.8"/>
+
+    <circle r="2.8" fill="#39ff7a">
+      <animateMotion dur="3.8s" repeatCount="indefinite" path="M36,50 L96,40 L152,72 L74,104 L36,50"/>
+    </circle>
+
+    <text x="12" y="124" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5">
+      <tspan fill="#39ff7a">● </tspan><tspan fill="#5f8d68">uptime </tspan><tspan fill="#eafff1">99.98%</tspan><tspan fill="#5cf6ff"> · TLS</tspan>
+    </text>
+  </g>
+
+  <!-- Subtle bottom accent -->
+  <rect x="28" y="261" width="844" height="2" fill="url(#phosphorLine)" opacity="0.5"/>
+</svg>
