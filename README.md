@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Email-iammeysamfzt%40gmail.com-050805?style=for-the-badge&logo=gmail&logoColor=ffd24a&labelColor=070b07&color=ffd24a" alt="Email" />
 </a>
 <a href="https://t.me/meysamfzt">
-  <img src="https://img.shields.io/badge/Telegram-%40meysam_fzt-050805?style=for-the-badge&logo=telegram&logoColor=5cf6ff&labelColor=070b07&color=5cf6ff" alt="Telegram" />
+  <img src="https://img.shields.io/badge/Telegram-%40meysamfzt-050805?style=for-the-badge&logo=telegram&logoColor=5cf6ff&labelColor=070b07&color=5cf6ff" alt="Telegram" />
 </a>
 <a href="https://www.karlancer.com/review/BK1589573">
   <img src="https://img.shields.io/badge/Karlancer-100%25_Success-050805?style=for-the-badge&logo=checkmarx&logoColor=39ff7a&labelColor=070b07&color=2bbf5c" alt="Karlancer Reviews" />
