@@ -77,7 +77,7 @@ Status   ● available for contract, full-time & freelance (~15m reply)
     <td width="50%" valign="top">
       <h3><code>urban-jungle/</code> — Interactive Web Experience</h3>
       <p>
-        Conceptual interactive <strong>Urban Jungle</strong> canvas blending 60fps scroll choreography, layered depth, and custom spatial transitions with zero heavy frameworks.
+        Conceptual interactive <strong>Urban Jungle</strong> canvas blending 60fps scroll choreography, layered depth, and custom spatial transitions with zero heavy frameworks(User-Friendly UI/UX).
       </p>
       <p>
         <code>JavaScript</code> · <code>CSS3</code> · <code>Interactive</code> · <code>Open Source</code>
