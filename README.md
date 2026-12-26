@@ -25,7 +25,7 @@
 
 ## `$ whoami --full`
 
-I'm **mEYSAm Fazel** (`mEYSAmFzT`) — a **Web Development, Network & Infrastructure Specialist** based in Tehran (UTC+3:30) with **6+ years** of hands-on experience shipping end-to-end systems.
+I'm **mEYSAm Fazel** (`mEYSAmFzT`) — a **Web Development, Network & Infrastructure Specialist** based in Tehran (UTC+3:30) with **7+ years** of hands-on experience shipping end-to-end systems.
 
 Unlike isolated workflows that separate UI from ops, I bridge **pixel-level front-end craft** with **hardened Linux servers and resilient network architecture**—delivering products that look sharp on the surface and stay fast, secure, and reliable underneath.
 
